@@ -20,3 +20,27 @@
 - `scripts/make_full_stats.py` — скрипт формирования сводных таблиц.
 - `results/MASTER_BASE_v0.2.xlsx` — обезличенный кодированный датасет по 642 рассказам (без полных текстов с соблюдением авторских прав).
 - `results/FULL_PIVOT_TABLES.xlsx` и `results/FULL_STATS_ALL_84.md` — сводные проценты по всем 84 параметрам и 6 площадкам.
+# A Cross-Section of Russian-Language Short Fiction and Fantasy 2026 (642 Stories, 84 Parameters)
+
+An open literary and data research study of contemporary short prose. Author: Andrey Narrativ (writer, creator of the "sim-narrative" method, judge of the IX International Literary Fiction Competition "Bradbury Cup – 2026").
+
+## On the boundaries of the sample and the approach
+
+The corpus includes 642 unique stories (after automatic cleaning removed 482 duplicates) from 6 literary and competition platforms of 2026: "Bradbury Cup," "Flight of Fantasy" (spring and autumn), Author.Today, "Fabula," and "Proza.ru." The sample focuses primarily on fantasy, mysticism, and adjacent directions of short speculative fiction.
+
+The data do not claim to be an exhaustive picture of all literature — this is an invitation to reflection, an attempt to sense living shifts in themes, heroes, and intonations of 2026, and a reason for open discussion.
+
+## Some observations from the sample
+
+- **Local mythology instead of familiar templates:** Slavic, Nordic, and folklore mythology (I03) appears in 39.7% of stories (and in the "Bradbury Cup" selection — in 54.2%), while classical Western fantasy markers occupy a modest share: dragons — 5.9%, elves — 5.6%, magical academies — 2.5%.
+- **Difference of optics between competitions and online platforms:** in competitions ("Flight of Fantasy," "Bradbury Cup") the share of psychologism and deep self-reflection is noticeably higher (25–28% versus 11.1% on Author.Today), whereas on Author.Today bright, reconciling endings are more common (26% versus 4–11.7% on "Flight of Fantasy").
+- **Technology on the periphery:** the theme of AI, robots, and digital doubles (I01) is touched upon in only 3.4% of texts in this sample.
+
+## Repository structure
+
+- `docs/01_CODEBOOK_v0.2.md` (`.docx`) — methodology and decoding of the 84 research variables.
+- `docs/AI_WORKFLOW_GUIDE.md` — instructions for working with the database and templates for analytical queries.
+- `scripts/run_analysis.py` — script for batch coding of the corpus via the LLM API.
+- `scripts/make_full_stats.py` — script for generating summary tables.
+- `results/MASTER_BASE_v0.2.xlsx` — anonymized coded dataset covering 642 stories (without full texts, in compliance with copyright).
+- `results/FULL_PIVOT_TABLES.xlsx` and `results/FULL_STATS_ALL_84.md` — summary percentages for all 84 parameters and 6 platforms.
