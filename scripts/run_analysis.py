@@ -70,7 +70,7 @@ def analyze_text(text: str):
                 model=MODEL,
                 messages=[
                     {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": f"Проанализируй рассказ и заполни все 78 кодов в scores:\n\n{clipped}"}
+                    {"role": "user", "content": f"Проанализируй рассказ и заполни все 84 кода в scores:\n\n{clipped}"}
                 ],
                 temperature=0.1,
                 response_format={"type": "json_object"}

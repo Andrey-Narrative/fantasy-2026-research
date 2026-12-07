@@ -101,13 +101,13 @@ for code in LABELS:
 plat_df = (bin_df.groupby("Платформа").mean() * 100).round(1).T
 
 with pd.ExcelWriter(OUT_DIR / "FULL_PIVOT_TABLES.xlsx") as writer:
-    stats_df.to_excel(writer, sheet_name="Все_78_переменных", index=False)
+    stats_df.to_excel(writer, sheet_name="Все_84_переменных", index=False)
     plat_df.to_excel(writer, sheet_name="Сравнение_площадок_%")
 
 md_lines = [f"# Полная сводка по всем 78 переменным (корпус: {total} рассказов)\n"]
 md_lines.append(stats_df.to_markdown(index=False))
-(OUT_DIR / "FULL_STATS_ALL_78.md").write_text("\n".join(md_lines), encoding="utf-8")
+(OUT_DIR / "FULL_STATS_ALL_84.md").write_text("\n".join(md_lines), encoding="utf-8")
 
 print("ГОТОВО! Созданы файлы:")
 print("1. Excel со всеми таблицами:", OUT_DIR / "FULL_PIVOT_TABLES.xlsx")
-print("2. Полный Markdown-отчёт:", OUT_DIR / "FULL_STATS_ALL_78.md")
+print("2. Полный Markdown-отчёт:", OUT_DIR / "FULL_STATS_ALL_84.md")
